@@ -1,0 +1,57 @@
+Customer Name,Bilal Hassan Khan,,,
+Wallet ID,bilalhk91,,,
+Wallet Account Number,03001234567,,,
+IBAN,PK91NAYA0000003001234567,,,
+Registered CNIC,42201-7654321-3,,,
+Registered Email,bilal.hkhan91@gmail.com,,,
+Linked Card,521234******2070,,,
+Statement Period,01 Apr 2026 to 30 Apr 2026,,,
+Opening Balance,"8,450.50",Closing Balance,"21,294.29",
+Total Spent,"105,456.21",Total Received,"118,300.00",
+,,,,
+TIMESTAMP,TYPE,DESCRIPTION,AMOUNT,BALANCE
+2026-04-01 08:55:12,Merchant Payment,Paid to Foodpanda Karachi PK|Visa xxxx2070,-1240.50,7210.00
+2026-04-01 18:22:47,Mobile Top-Up,Mobile top-up purchased |Ufone 0333-1234567 Nickname: my ufone,-500.00,6710.00
+2026-04-02 10:14:03,Raast In,"Incoming fund transfer from Bilal Hassan Khan, Crescent Bank IBAN PK36SCBL0000001123456702|Transaction ID 240930066601122334","+25,000.00","31,710.00"
+2026-04-02 13:40:29,Merchant Payment,Paid to Foodpanda Karachi PK|Visa xxxx2070,-985.75,30724.25
+2026-04-03 19:22:51,Peer to Peer,Money sent to Hamza Qureshi|(hamzaq7788@nayapay) NayaPay xxxx445,-5000.00,25724.25
+2026-04-04 09:12:36,Online,Paid to Careem Rides Karachi PK|Visa xxxx2070,-435.00,25289.25
+2026-04-04 21:48:10,Merchant Payment,Paid to Foodpanda Karachi PK|Visa xxxx2070,-1512.30,23776.95
+2026-04-05 16:40:44,Bill Payment (1LINK),Paid to StormFiber|Consumer Number: 88123456700021 Consumer Name: Bilal Khan Alias: Internet Bill,-4200.00,19576.95
+2026-04-06 12:05:18,POS,"Paid to IMTIAZ SUPER MARKET, GULSHAN BRANCH KARACHI PK|Visa xxxx2070",-6320.40,13256.55
+2026-04-07 18:41:09,Raast Out,Outgoing fund transfer to Bilal Hassan Khan SadaPay-7703|Nickname: my sadapay Transaction ID 240930071102233445,-8000.00,5256.55
+2026-04-08 20:31:55,Merchant Payment,Paid to Foodpanda Karachi PK|Visa xxxx2070,-742.99,4513.56
+2026-04-09 12:35:27,Raast In,"Incoming fund transfer from Gulf Freelance Portal LLC MCB-9911|Invoice GFP-2026-0412, Transaction ID 240930074401556677","+62,500.00","67,013.56"
+2026-04-09 13:02:41,Raast Out,Outgoing fund transfer to Ammi Jaan easypaisa Bank-8834|Nickname: Ammi kharcha Transaction ID 240930074512345678,"-15,000.00","52,013.56"
+2026-04-10 20:12:33,Online,Paid to Careem Rides Karachi PK|Visa xxxx2070,-850.00,51163.56
+2026-04-11 21:30:02,Peer to Peer,Money received from Ayesha Siddiqui|(ayesha.sid@nayapay) NayaPay xxxx998,+3000.00,54163.56
+2026-04-12 12:01:14,Cash Withdrawal,Cash Withdrawn at ATM|Visa xxxx2070 Trace 662209118845,"-20,000.00","34,163.56"
+2026-04-12 14:44:58,POS,Paid to CHASE UP SHOPPING KARACHI PK|Visa xxxx2070,-2890.00,31273.56
+2026-04-13 09:02:11,Service,SIM reissue verification|CNIC 42201-7654321-3 submitted at Ufone franchise Gulshan,0.00,31273.56
+2026-04-13 23:11:37,Merchant Payment,Paid to Foodpanda Karachi PK|Visa xxxx2070,-1105.50,30168.06
+2026-04-14 22:18:26,Merchant Payment,Paid to Foodpanda Karachi PK|Visa xxxx2070,-980.25,29187.81
+2026-04-14 22:18:26,Merchant Payment,Paid to Foodpanda Karachi PK|Visa xxxx2070,-980.25,29187.81
+2026-04-15 10:20:05,Refund,Refund from Foodpanda Karachi PK|Visa xxxx2070 confirmation sent to bilal.hkhan91@gmail.com,+980.25,30168.06
+2026-04-15 19:35:48,Mobile Top-Up,Mobile top-up purchased |Zong (0315) 1234567 Nickname: office sim,-300.00,29868.06
+2026-04-16 21:27:12,Bill Payment (1LINK),Paid to K-Electric|Consumer Number: 40012345678901 Consumer Name: Bilal Khan Alias: ELECTRICITY â_x009a_¡,-9120.00,20748.06
+2026-04-16 21:31:39,Bill Payment (1LINK),Paid to Karachi Water & Sewerage Corporation|Consumer Number: Consumer Name: Owner Alias: Pani,-1450.00,19298.06
+2026-04-17 13:26:44,Merchant Payment,Paid to KFC Gulshan Karachi PK|Visa xxxx2070,-1890.00,17408.06
+2026-04-18 15:44:21,Online,Paid to Daraz.pk Karachi PK|Visa xxxx2070 Order 402-8871253-1123456,-3499.00,13909.06
+2026-04-19 11:08:53,Peer to Peer,Money received from Hamza Qureshi|(hamzaq7788@nayapay) NayaPay xxxx445,+2500.00,16409.06
+2026-04-20 10:09:32,Raast Out,Outgoing fund transfer to Muhammad Irfan easypaisa Bank-5521|Nickname: Irfan bhai plumber 0345 9876543 Transaction ID 240930079900112233,-2500.00,13909.06
+2026-04-20 22:47:15,Merchant Payment,Paid to HAMZA GENERAL STORE KARACHI PK|Visa xxxx2070,-664.80,13244.26
+2026-04-21 09:15:40,Online,Paid to Careem Rides Karachi PK|Visa xxxx2070,-390.00,12854.26
+2026-04-22 17:54:07,Subscription,"Paid to Spotify AB, Stockholm SE|Visa xxxx2070",-499.00,12355.26
+2026-04-23 20:02:59,POS,PAID TO SHANDAR SHINWARI RESTAURANT NATIONAL HIGHWAY KARACHI PK|Visa xxxx2070,-3150.00,9205.26
+2026-04-24 12:30:11,Raast In,Incoming fund transfer from Bilal Hassan Khan Crescent-6702|Transaction ID 240930080511223344,"+15,000.00","24,205.26"
+2026-04-24 12:33:57,Cash Withdrawal,Cash Withdrawn at ATM|Visa xxxx2070 Trace 662209224466,"-10,000.00","14,205.26"
+2026-04-25 21:03:16,Raast Out,Outgoing fund transfer to Bilal Hassan Khan Crescent-6702|Nickname: main bank Transaction ID 240930081234567890,-5000.00,9205.26
+2026-04-26 14:19:02,Merchant Payment,Paid to Foodpanda Karachi PK|Visa xxxx2070,-873.45,8331.81
+2026-04-27 00:00:03,Peer to Peer,Money sent to Hamza Qureshi|(hamzaq7788@nayapay) NayaPay xxxx445,-1500.00,6831.81
+2026-04-28 16:45:23,Raast In,Incoming fund transfer from Bilal Hassan Khan SadaPay-7703|Transaction ID 240930082209876543,"+10,300.00","17,131.81"
+2026-04-29 19:21:34,Reversal,Transaction reversal ATM decline Trace 662209335577|Visa xxxx2070,+2000.00,19131.81
+2026-04-29 23:55:50,Merchant Payment,Paid to Netflix.com Amsterdam NLD|Visa xxxx2070,-1100.00,18031.81
+2026-04-30 18:37:29,Mobile Top-Up,Mobile top-up purchased |Ufone 0333-1234567 Nickname: my ufone,-500.00,17531.81
+2026-04-30 21:12:08,Merchant Payment,Paid to Foodpanda Karachi PK|Visa xxxx2070,-898.90,16632.91
+2026-04-30 22:40:19,Raast In,Incoming fund transfer from Osman Tariq Meezan-3312|Nickname: cricket fund wapsi Transaction ID 240930083300445566,+6000.00,22632.91
+2026-04-30 23:59:58,Fee,Monthly service charges incl. FED|Ref FEE-APR26-9981,-1338.62,21294.29

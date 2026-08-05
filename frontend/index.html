@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial PII Scrubber</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Financial PII Scrubber</h1>
+
+<div class="card">
+
+<h2>1. Scrub Folder</h2>
+
+<input
+id="folderPath"
+type="text"
+placeholder="Enter folder path">
+
+<button onclick="scrubFolder()">
+Scrub
+</button>
+
+</div>
+
+
+<div class="card">
+
+<h2>2. Analyze</h2>
+
+<input
+id="documentId"
+type="text"
+placeholder="Document ID">
+
+<button onclick="analyzeDocument()">
+Analyze
+</button>
+
+</div>
+
+
+<div class="card">
+
+<h2>3. Chat</h2>
+
+<textarea
+id="question"
+placeholder="Ask something..."></textarea>
+
+<button onclick="chatDocument()">
+Ask
+</button>
+
+</div>
+
+
+<div class="card">
+
+<h2>Response</h2>
+
+<pre id="output"></pre>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+PayPal Activity Export — generated 01 May 2026 03:14 UTC
+Account: bilal.hkhan91@gmail.com
+Account Holder: Bilal Hassan Khan
+Account Type: Personal (Verified)
+Linked Card: Visa x-2070 (expires 09/28)
+Linked Bank: Crescent Bank ****6677
+Registered Phone: +92-300-1234567
+Billing Address: House B-47, Street 11, Gulshan-e-Iqbal Block 6, Karachi 75300, PK
+Login IP (last): 39.51.202.114
+
+Date, Name / Email, Type, Status, Amount, Fees, Total
+03 Apr 2026, Upwork Escrow Inc (payments@upwork.com), Payment Received, Completed, +$220.00 USD, -$4.40, +$215.60
+03 Apr 2026, Currency Conversion PKR, Transfer, Completed, +PKR 61050.00, PKR 0.00, +PKR 61050.00
+08 Apr 2026, GitHub Inc, Preapproved Payment, Completed, -$10.00 USD, $0.00, -$10.00
+12 Apr 2026, Payoneer Withdrawal Ref W-88213345, Withdrawal, Pending then Completed, -$150.00 USD, -$2.50, -$152.50
+15 Apr 2026, Fiverr International Ltd, Payment Received, Completed, +$85.00 USD, -$1.70, +$83.30
+15 Apr 2026, Fiverr International Ltd, Payment Received, Completed, +$85.00 USD, -$1.70, +$83.30
+16 Apr 2026, Fiverr International Ltd, Payment Reversal, Completed, -$85.00 USD, +$1.70, -$83.30
+18 Apr 2026, Namecheap Inc order 44120933 domain bilalbuilds.dev, Payment, Completed, -$12.98 USD, $0.00, -$12.98
+22 Apr 2026, TRANSFER TO NATIONAL SAVINGS not related note to self, Note, -, -, -, -
+26 Apr 2026, hamza.qureshi.dev@gmail.com, Money Sent, Completed, -$40.00 USD, $0.00, -$40.00
+29 Apr 2026, Steam Games (Valve Corp), Payment, Completed, -$4.99 USD, $0.00, -$4.99
+
+Transaction IDs: 8XJ22190T7002841M, 4PL80331B2114902K, 1MC55672H9330217N, 9RT10448V5567823Q
+Customer Support Reference: PP-D-1122334455 (call +1 888-221-1161)
